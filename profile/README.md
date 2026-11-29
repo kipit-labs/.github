@@ -7,9 +7,10 @@
   <a href="https://kipitlabs.mathieuhoyer.fr">kipitlabs.mathieuhoyer.fr</a>
 </p>
 
-| Project | What it does | |
-|---|---|---|
-| [kipitiny](https://github.com/kipit-labs/kipitiny) | Lightweight self-hosted PaaS: Docker apps and databases, restore-tested backups, run by AI agents over MCP, in ~15 MB of RAM. | [Demo](https://kipitiny.mathieuhoyer.fr/demo) · [Docs](https://kipitiny.mathieuhoyer.fr/docs) |
-| [kipitrek](https://github.com/kipit-labs/kipitrek) | Import your GPX files and see all your hikes on one map. | |
-| [kipitfit](https://github.com/kipit-labs/kipitfit) | Self-hosted workout tracker: routines, sets, records, friends. PWA. | Early |
-| [kipitidy](https://github.com/kipit-labs/kipitidy) | The shared UI kit: compact shadcn-based React components and Tailwind v4 theme. | [npm](https://www.npmjs.com/package/@kipit-labs/kipitidy) |
+| | Project | What it does | |
+|---|---|---|---|
+| <img src="logos/kipitiny.svg" alt="" width="32"> | [kipitiny](https://github.com/kipit-labs/kipitiny) | Lightweight self-hosted PaaS: Docker apps and databases with automatic HTTPS, verified backups, zero-downtime deploys and Cloudflare DNS/tunnels. Run by AI agents over MCP. A single Go binary. | [Website](https://kipitiny.mathieuhoyer.fr) · [Demo](https://kipitiny.mathieuhoyer.fr/demo) · [Docs](https://kipitiny.mathieuhoyer.fr/docs) |
+| <img src="logos/kipitrek.svg" alt="" width="32"> | [kipitrek](https://github.com/kipit-labs/kipitrek) | Self-hosted GPX viewer: import your GPX files and see all your hikes on one map. | [Website](https://kipitrek.mathieuhoyer.fr) |
+| <img src="logos/kipitfit.svg" alt="" width="32"> | [kipitfit](https://github.com/kipit-labs/kipitfit) | Self-hosted workout tracker: routines, live set logging with rest timer, records and progress, friends' feed. PWA. | In the works |
+| <img src="logos/kipitid.svg" alt="" width="32"> | [kipitid](https://github.com/kipit-labs/kipitid) | One account for every kipit labs app deployed together: OpenID Connect provider plus shared profiles and friends. | In the works |
+| <img src="logos/kipitidy.svg" alt="" width="32"> | [kipitidy](https://github.com/kipit-labs/kipitidy) | The shared UI kit: compact shadcn-based React components and their Tailwind v4 theme. | [npm](https://www.npmjs.com/package/@kipit-labs/kipitidy) |
